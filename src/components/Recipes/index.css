@@ -1,0 +1,10 @@
+.recipe-container {
+  background-image: linear-gradient(yellow, orange);
+  background-size: cover;
+  height: 100vh;
+  overflow: auto;
+}
+
+.recipe-list {
+  list-style-type: none;
+}

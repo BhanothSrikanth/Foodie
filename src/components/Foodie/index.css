@@ -1,0 +1,29 @@
+.container {
+    background-image: linear-gradient(yellow, orange);
+    background-size: cover;
+    height: 100vh;
+}
+
+.lower-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.tablist-container {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* For the container of FoodItem cards */
+.foodItem-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 0;
+  margin: 20px 0;
+}
